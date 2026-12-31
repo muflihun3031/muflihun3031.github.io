@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.muflihun3031.twa",
+    "sha256_cert_fingerprints": ["A2:3F:7D:BA:79:63:5D:72:C1:32:4A:92:F7:0B:A6:E3:79:5D:E2:3D:B4:8D:43:0D:FF:46:34:07:FC:38:CA:C7"]
+  }
+}]
